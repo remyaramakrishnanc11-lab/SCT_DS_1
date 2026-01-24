@@ -95,7 +95,7 @@ This task demonstrates the effective use of data visualization techniques to ana
 ## 👩‍💻 Author
 
 **Remya C**
-Student | Data Science
+Student 
 
 ---
 
