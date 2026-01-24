@@ -106,4 +106,4 @@ Student | Data Science
 
 ---
 
-⭐ If you find this project useful, feel free to star the repository!
+
